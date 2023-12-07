@@ -38,6 +38,6 @@ All members of CareConnect met in person on 9/24/2023 to talk about what needs t
 
 -------------------------------------------
 
-Additionally, we will be working on setting up the react app with node and routing the pages together. -> NF1. Performance
+Additionally, we will be working on setting up the react app with node and routing the pages together. -> NF1. Performance & NF4. Compatibility.
 
 
