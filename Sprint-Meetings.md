@@ -1,4 +1,4 @@
-# Sprint Meetings
+
 <br>
 
 ## Sprint 1 Meeting
