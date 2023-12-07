@@ -1,7 +1,7 @@
-# SCRUM MEETINGS
+
 <br>
 
-## SCRUM Meeting 1
+# SCRUM Meeting 1
 
 | Time                 | Attendees            | Description            |
 |----------------------|----------------------|------------------------|
@@ -12,7 +12,7 @@
 <br>
 
 
-## SCRUM Meeting 2
+# SCRUM Meeting 2
 
 | Time                 | Attendees            | Description            |
 |----------------------|----------------------|------------------------|
@@ -21,7 +21,7 @@
 
 <br>
 
-## SCRUM Meeting 3
+# SCRUM Meeting 3
 
 | Time                 | Attendees            | Description            |
 |----------------------|----------------------|------------------------|
