@@ -1,7 +1,7 @@
 
 <br>
 
-## Sprint 1 Meeting
+#Sprint 1 Meeting
 
 | Time                 | Attendees            | Description            |
 |----------------------|----------------------|------------------------|
@@ -12,7 +12,7 @@
 <br>
 
 
-## Sprint 2 Meetings
+#Sprint 2 Meetings
 
 | Time                 | Attendees            | Description            |
 |----------------------|----------------------|------------------------|
@@ -21,7 +21,7 @@
 
 <br>
 
-## Sprint 3 Meetings
+#Sprint 3 Meetings
 
 | Time                 | Attendees            | Description            |
 |----------------------|----------------------|------------------------|
