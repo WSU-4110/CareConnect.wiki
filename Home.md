@@ -6,15 +6,15 @@ At CareConnect we are aiming to develop a web app that will assist people having
 ## TEAM MEETINGS
 <br>
 
-# Sprint Meetings:
+### Sprint Meetings:
 - [Sprint Meetings](./Sprint-Meetings)
 <br>
 
-# SCRUM Meetings:
+### SCRUM Meetings:
 - [SCRUM Meetings](./SCRUM-Meetings)
 <br>
 
-# Sprint Retrospective Meetings:
+### Sprint Retrospective Meetings:
 - [Sprint Retrospective Meetings](./Sprint-Retrospective-Meetings)
 <br>
 
