@@ -13,14 +13,14 @@ To achieve our mission, we're leveraging the following technologies:
 - **Node.js and Express.js**: Powering the server-side logic and API endpoints.
 - **MongoDB**: Storing user data securely and efficiently.
 
-### Authentication and Authorization
+#Authentication and Authorization
 - **JWT (JSON Web Tokens)**: Ensuring secure user authentication and authorization.
 
 
-### Continuous Integration/Continuous Deployment (CI/CD)
+#Continuous Integration/Continuous Deployment (CI/CD)
 - **GitHub Actions**: Automating our development workflow for faster and reliable releases.
 
-## Our Goal
+#Our Goal
 
 Our goal is to leverage these technologies to create a seamless and secure platform that promotes mental well-being and facilitates connections within our community. We are committed to using cutting-edge technology to ensure a positive and effective user experience.
 
